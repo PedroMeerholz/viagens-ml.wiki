@@ -8,6 +8,11 @@
 
 ### Um ponto importante do processamento que realizamos foi o agrupamento de categorias pouco representativas. Para simplificar a análise, todas as cidades destino com menos de 100 registros foram reunidas em uma categoria chamada “Outras cidades”. Essa estratégia reduz a dispersão das categorias, permitindo uma análise mais clara e facilitando o uso em modelos preditivos, já que variáveis categóricas muito fragmentadas podem prejudicar a performance.
 
-### Na análise exploratória dos dados (EDA), diferentes métodos gráficos são aplicados para melhor compreensão. Os histogramas mostram a distribuição de variáveis como idade e custo desejado, permitindo identificar padrões, como concentrações em determinadas faixas etárias ou preferências de gastos. Os boxplots complementam essa visão, destacando valores extremos (outliers) que podem indicar casos atípicos. Já os gráficos de barras são aplicados em variáveis categóricas, como cidades de origem e de destino, ajudando a visualizar quais locais aparecem com maior frequência no conjunto.
+### Na análise exploratória dos dados (EDA), diferentes métodos gráficos são aplicados para melhor compreensão. 
+
+<img width="859" height="470" alt="image" src="https://github.com/user-attachments/assets/2488d189-36b3-4e04-a64e-edd23ce4e719" />
+
+
+Os histogramas mostram a distribuição de variáveis como idade e custo desejado, permitindo identificar padrões, como concentrações em determinadas faixas etárias ou preferências de gastos. Os boxplots complementam essa visão, destacando valores extremos (outliers) que podem indicar casos atípicos. Já os gráficos de barras são aplicados em variáveis categóricas, como cidades de origem e de destino, ajudando a visualizar quais locais aparecem com maior frequência no conjunto.
 
 ### Até esse ponto, o trabalho estabelece um pipeline de análise bem estruturado: o dataset é carregado, limpo, transformado e explorado visualmente. Isso cria a base necessária para avançar em análises mais complexas, como correlações entre variáveis, seleção de atributos mais relevantes e até a construção de modelos preditivos para entender o perfil dos viajantes e prever destinos prováveis.
