@@ -22,36 +22,4 @@ Imagem 02 - Boxplot Destacando Valores Extremos
 Após a fase de exploração inicial, o notebook avançou para a análise de relevância das variáveis em relação ao destino da viagem. Para isso, primeiramente foi necessário preparar os dados. A coluna Cidade_Origem, de natureza categórica, foi convertida em valores numéricos por meio do LabelEncoder, permitindo que os algoritmos estatísticos conseguissem processar essa informação.
 
 Em seguida, foi feita a separação entre variáveis independentes (X) e a variável alvo (y). Todas as colunas do dataset, exceto a de Cidade_Destino, foram consideradas atributos preditores. Já o destino da viagem (variável alvo) também foi convertido de texto para números com o LabelEncoder, de modo que cada cidade fosse representada por um código inteiro.
-***
-> # Separate features (X) and target (y)
-> le = LabelEncoder()
-> df['Cidade_Origem'] = le.fit_transform(df['Cidade_Origem'])
-> X = df.drop(['Cidade_Destino'], axis=1)
-> y_str = df['Cidade_Destino']
 
-> # 2. Encode the string target variable
-> y_encoded = le.fit_transform(y_str)
-
-> # 3. Calculate ANOVA F-test scores
-> # Returns F-scores and p-values
-> f_scores, p_values = f_classif(X, y_encoded)
-
-> # 4. Calculate Mutual Information scores
-> mi_scores = mutual_info_classif(X, y_encoded)
-
-> # 5. Display the results
-> results = pd.DataFrame({
->     'Feature': X.columns,
->     'F-Score': f_scores,
->     'P-Value': p_values,
->     'Mutual Information': mi_scores
-> })
-
-> # Sort by F-score for better readability
-> results_sorted = results.sort_values(by='F-Score', ascending=False).reset_index(drop=True)
-> print(results_sorted)
-
-> # You can see the original mapping
-> print("\nLabel Mapping:")
-> for i, class_name in enumerate(le.classes_):
->     print(f"{class_name}: {i}")
