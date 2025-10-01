@@ -1,4 +1,4 @@
-**Análise Exploratória de Dados**
+## **Análise Exploratória de Dados**
 
 O trabalho foi iniciado com a preparação do ambiente, onde foram importadas as bibliotecas necessárias para manipulação e análise dos dados. Foram utilizadas ferramentas como Pandas para organização em DataFrames, Matplotlib e Seaborn para geração de gráficos e visualizações, além de funções do Scikit-learn voltadas para pré-processamento e análise estatística. Esse conjunto garantiu tanto a manipulação eficiente dos dados quanto a possibilidade de aplicar técnicas analíticas e de aprendizado de máquina posteriormente.
 
